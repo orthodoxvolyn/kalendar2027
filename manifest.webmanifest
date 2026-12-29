@@ -1,0 +1,38 @@
+{
+ "id": "/kalendar/",
+ "name": "Церковний календар 2027",
+ "short_name": "Календар 2027",
+ "description": "Календар літургічного року на 2027: свята, святі, євангельські та апостольські читання, уставні примітки на кожен день.",
+ "lang": "uk",
+ "dir": "ltr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#faf6ee",
+ "theme_color": "#6b1f2a",
+ "categories": [
+  "books",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
