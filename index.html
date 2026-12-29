@@ -126,5 +126,6 @@ cur=todayIdx();mon=D[cur].m;render();
 let lastDate=new Date().toDateString();document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){const s=new Date().toDateString();if(s!==lastDate){lastDate=s;if(view==='day')go(todayIdx())}}});
 try{if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.serviceWorker.addEventListener('controllerchange',()=>{try{if(!sessionStorage.getItem('swr')){sessionStorage.setItem('swr','1');location.reload()}}catch(e){}})}catch(e){}
 </script>
+<script data-goatcounter="https://orthodoxvolyn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
